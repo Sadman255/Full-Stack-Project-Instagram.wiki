@@ -7,17 +7,17 @@
       1: {
         id: 5,
         caption: "dummy_text_1",
-        userId: 3,
+        user_id: 3,
       },
       2: {
         id: 2,
         caption: "dummy_text_2",
-        userId: 10,
+        user_id: 10,
       },
       3: {
         id: 5,
         caption: "dummy_text_3",
-        userId: 15,
+        user_id: 15,
       }
     },
     users: {
@@ -34,24 +34,24 @@
         image_id: [ 2 ],
       }
     },
-    Likes: {
+    likes: {
       1: {
         user_id: 11,
         image_id: 1,
       },
       13: {
         user_Id: 25,
-        imageId: 4,
+        image_id: 4,
       },
       15: {
         user_id: 25,
-        imageId: 3,
+        image_id: 3,
       },
     },
-    Comments: {
+    comments: {
       1: {
         user_id: 11,
-        imageId: 2,
+        image_id: 2,
         body: "Looking good",
       },
       13: {
@@ -61,11 +61,11 @@
       },
       15: {
         user_id: 25,
-        imageId: 5,
+        image_id: 5,
         body: "Love it",
       },
     },
-    Followers: {
+    followers: {
       1: {
         followed_by_id: 11,
         follows_id: [5, 6, 3, 8, 9],

@@ -1,3 +1,6 @@
+
+```
+
 {
   entities: {
     images: {
@@ -90,3 +93,5 @@
   },
   session: { currentUserId: 25 }
 }
+
+```

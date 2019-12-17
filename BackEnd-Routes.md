@@ -10,8 +10,8 @@
    * ```POST /api/users```   - sign up
 
 #  2- session:
-   *```POST  /api/session```  -  log in
-   *```DELETE /api/session``` - log out
+   * ```POST  /api/session```  -  log in
+   * ```DELETE /api/session``` - log out
 
 #  3- images:
    * ```GET    /api/images/id```            -returns all images from the user the current user is following

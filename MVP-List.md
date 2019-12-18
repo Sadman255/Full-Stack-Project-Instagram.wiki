@@ -1,14 +1,15 @@
  
  <ol>
-    <li> Hosting on Heroku -1 Day (12/16)</li>
-    <li> User Auth - 2 days (12/17)
+    * Hosting on Heroku -1 Day (12/16)</li>
+    * User Auth - 2 days (12/17)
       <ol>
           <li>An user can create an account</li>
           <li>An existing user is able to login/logout</li>
           <li>Demo Login is available for all users</li>
-     </ol>
+      </ol> 
+    </li>
  </ol>
-</li>
+
 
 <ol>
     <li> Images -2 Days (12/19)</li>
